@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "name": "official-web",
+    "description": "Maintained AgToosa official pilot pack for web application workflows (local candidate submission).",
+    "author": "sky2464",
+    "version": "0.1.0",
+    "url": "https://github.com/sky2464/AgToosa/releases/download/v5.3.53/official-web-0.1.0.tar.gz",
+    "sha256": "5316fd39795fd8c505d953cb396fe434cc9d1e8f062927cf4b5e04d5b4f6ebd2",
+    "verified": false
+  },
+  {
+    "name": "official-api",
+    "description": "Maintained AgToosa official pilot pack for API and backend service workflows (local candidate submission).",
+    "author": "sky2464",
+    "version": "0.1.0",
+    "url": "https://github.com/sky2464/AgToosa/releases/download/v5.3.53/official-api-0.1.0.tar.gz",
+    "sha256": "c72675b2b266c5792c4f2fbe33b2efe191a53863e7acbc59a5a856bed01c5690",
+    "verified": false
+  },
+  {
+    "name": "official-infra",
+    "description": "Maintained AgToosa official pilot pack for infrastructure and security workflows (local candidate submission).",
+    "author": "sky2464",
+    "version": "0.1.0",
+    "url": "https://github.com/sky2464/AgToosa/releases/download/v5.3.53/official-infra-0.1.0.tar.gz",
+    "sha256": "6a929308437a47763495ff1d86029e78fc23c58fb53186e79b833585f10cc20d",
+    "verified": false
+  }
+]
